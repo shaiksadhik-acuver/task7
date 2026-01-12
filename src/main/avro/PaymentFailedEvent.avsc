@@ -1,0 +1,9 @@
+{
+  "namespace": "com.sadhik.payment_service.dto",
+  "type": "record",
+  "name" : "PaymentFailedEvent",
+  "fields": [
+    { "name": "orderId", "type": "string" },
+    { "name": "reason", "type": "string" }
+  ]
+}

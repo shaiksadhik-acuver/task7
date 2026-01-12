@@ -1,0 +1,11 @@
+{
+  "type": "record",
+  "name": "OrderCreatedEvent",
+  "namespace": "com.sadhik.order_service.dto",
+  "fields": [
+    { "name": "orderId", "type": "long" },
+    { "name": "amount", "type": "double" },
+    { "name": "customerId", "type": "string" },
+    { "name": "timestamp", "type": "long" }
+  ]
+}

@@ -1,0 +1,11 @@
+
+{
+  "namespace": "com.sadhik.payment_service.dto",
+  "name": "PaymentProcessedEvent",
+  "type": "record",
+  "fields": [
+    { "name": "orderId", "type": "string" },
+    { "name": "paymentId", "type": "string" },
+    { "name": "status", "type": "string" }
+  ]
+}
